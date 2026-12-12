@@ -31,6 +31,8 @@ include::_syrniki.adoc[]
 
 include::_canadian_yellow_split_pea_soup_with_ham.adoc[]
 
+include::_ministrone_soup.adoc[]
+
 include::_pumpkin_soup.adoc[]
 
 :leveloffset: -1
