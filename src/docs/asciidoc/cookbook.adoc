@@ -86,6 +86,8 @@ inclide::_gyoza.adoc[]
 
 include::_honey_baked_ham.adoc[]
 
+include::_hungarian_goulash.adoc[]
+
 include::_irish_pork_sausages.adoc[]
 
 include::_mexican_chorizo.adoc[]
