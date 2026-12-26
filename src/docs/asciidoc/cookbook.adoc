@@ -156,6 +156,8 @@ include::_banana_bread.adoc[]
 
 include::_digestive_biscuits.adoc[]
 
+include::_irish_cheeseckake.adoc[]
+
 include::_irish_soda_bread.adoc[]
 
 include::_oatmeal_cookies.adoc[]
